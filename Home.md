@@ -1,17 +1,18 @@
-# Name: Job Match
+# Name
+## Job Match
 
 # Logo
 
-## Team Members 
+# Team Members 
 
 1. Christina Sullivan: https://github.com/cs03553n
 2. Rohan Rao: https://github.com/rohan3rao
 3. Michael Reynoso: https://github.com/mreynoso9595
 
-## Short Description of App
+# Short Description of App
 
 
-## Idea Proposal
+# Idea Proposal
 
 * Web or Mobile App Allowing Pace Students & Potential Employers to Swipe Left/Right on Job Applications
 * Matchmaker between Employers & Pace Students (On-Campus Employment only)
@@ -22,13 +23,13 @@
 * If both profiles (Candidate & Employer) ‘swipe right’ on each other’s profile, a connection is made.
 * A connection will result in a request for an interview with the candidate
 
-## Calendar
+# Calendar
 
 [The calendar for the project is here.]()
 
-## Product Backlog
+# Product Backlog
 
-### Complete By: Before Class October 29th
+## Complete By: Before Class October 29th
 
 Registration / Sign-In Page:
 * Registration of a new User profile (Two Button Options)
@@ -38,7 +39,7 @@ Registration / Sign-In Page:
 * Employee 
 * Candidate Profile 
 
-### End of Class October 29th 
+## End of Class October 29th 
 
 Employer Profile – 
 * Able to post multiple job listings on the same account 
@@ -58,7 +59,7 @@ Candidate Profile –
 * Other Credentials
 * Able to review multiple positions by swiping right or left on the job listing 
 
-### Complete By: End of Class November 12th
+## Complete By: End of Class November 12th
 
 Selection Process:
 
@@ -71,7 +72,7 @@ Selection Process:
 * No Request is Made
 * Decision is sent to candidate / No notification is sent
 
-### Complete By: End of Class November 26th
+## Complete By: End of Class November 26th
 
 Filters:
 * More than One Filter may be selected at one time:
@@ -90,31 +91,31 @@ Potential Filters:
 * Work-Study
 * Major
 
-## Architecture & Design
+# Architecture & Design
 
 
-## Content of the App
+# Content of the App
 
 
-## Testing By Other Teams
+# Testing By Other Teams
 
 
 [Link to Issues section](https://github.com/paceuniversity/CS3892018tea31/issues)
 
 
-## Process Reflection
+# Process Reflection
 
 * Agile, Software-Reuse Process
 
-## Communications Tools
+# Communications Tools
 
 
-## Tools
+# Tools
 
 
-## Final Presentation
+# Final Presentation
 
 
-## Final Video
+# Final Video
 
 ***
