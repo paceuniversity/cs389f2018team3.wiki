@@ -1,5 +1,6 @@
 # Name
-## Job Match
+
+Job Match
 
 # Logo
 
@@ -10,7 +11,6 @@
 3. Michael Reynoso: https://github.com/mreynoso9595
 
 # Short Description of App
-
 
 # Idea Proposal
 
@@ -93,15 +93,11 @@ Potential Filters:
 
 # Architecture & Design
 
-
 # Content of the App
-
 
 # Testing By Other Teams
 
-
 [Link to Issues section](https://github.com/paceuniversity/CS3892018tea31/issues)
-
 
 # Process Reflection
 
@@ -109,12 +105,9 @@ Potential Filters:
 
 # Communications Tools
 
-
 # Tools
 
-
 # Final Presentation
-
 
 # Final Video
 
